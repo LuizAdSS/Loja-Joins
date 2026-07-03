@@ -1,0 +1,6 @@
+CREATE DATABASE minha_loja;
+USE minha_loja;
+CREATE TABLE produtos(
+id_produtos INT AUTO_INCREMENT PRIMARY KEY;
+nome VARCHAR(45) NOT NULL,
+
